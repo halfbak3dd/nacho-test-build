@@ -12,7 +12,7 @@ your default/fallback and roll back if anything misbehaves.
 
 Release: [nacho-testing-20261218](https://github.com/halfbak3dnacho/nacho-test-build/releases/tag/nacho-testing-20261218)
 
-### A. Combined test build - recommended
+### Combined test build
 - File: `nacho-public-test-20261218.zip`
   - size: 84,194,036 bytes
   - SHA-256: `052C828185D4EC3BF9DDC90710BCE1AAE392A03099140D15CC3934DBFFEDA32D`
@@ -28,15 +28,6 @@ Release: [nacho-testing-20261218](https://github.com/halfbak3dnacho/nacho-test-b
   GPU/TIER auto-detect, Options overlay (frame rate 30/40/60, stream budget 2500/2000 MB,
   controls/prompts Auto follow device / Xbox pad / PlayStation pad / Keyboard + mouse),
   themes Medianoche / Sol / Comal / Clasico, Saves / Open logs / Backup / Theme / Options / About.
-
-### B. Launcher-only update (official engine unchanged)
-- File: `nacho-launcher-v3-test.zip`
-  - size: 84,186,700 bytes
-  - SHA-256: `E6051B3870247B51F5ABB3EBA9AEF584C61BAFD581DFB4D9588C12C25ED73BAF`
-  - download: [nacho-launcher-v3-test.zip](https://github.com/halfbak3dnacho/nacho-test-build/releases/download/nacho-testing-20261218/nacho-launcher-v3-test.zip)
-- Sidecar: [`nacho-launcher-v3-test.sha256.txt`](nacho-launcher-v3-test.sha256.txt)
-- Same updated v3 launcher with the official LumeGX 1.0.8 engine binary and shaders unchanged.
-  Use this to isolate launcher issues from engine changes.
 
 ## Who can help
 
@@ -56,9 +47,8 @@ Release: [nacho-testing-20261218](https://github.com/halfbak3dnacho/nacho-test-b
    ```powershell
    Get-FileHash .\nacho-public-test-20261218.zip -Algorithm SHA256
    ```
-   It must match `052C828185D4EC3BF9DDC90710BCE1AAE392A03099140D15CC3934DBFFEDA32D` for the
-   combined build (or `E6051B3870247B51F5ABB3EBA9AEF584C61BAFD581DFB4D9588C12C25ED73BAF` for the
-   launcher-only zip).
+   It must match `052C828185D4EC3BF9DDC90710BCE1AAE392A03099140D15CC3934DBFFEDA32D`.
+   Or: `certutil -hashfile nacho-public-test-20261218.zip SHA256`.
 2. **Extract to a new empty folder** (for example `C:\nacho-test-20261218`). Do not extract over
    your stable `nacho` folder or your game folder. Close the game first; keep your stable
    package/saves as backup. Delete the old `Play Nacho 5600 XT.lnk` shortcut if present; this
@@ -88,7 +78,7 @@ Release: [nacho-testing-20261218](https://github.com/halfbak3dnacho/nacho-test-b
 
 Open an issue: [testing-report template](https://github.com/halfbak3dnacho/nacho-test-build/issues/new?template=testing-report.md)
 (or use [TESTING-REPORT-TEMPLATE.md](TESTING-REPORT-TEMPLATE.md)). Include:
-- exact zip filename + SHA-256, which package (combined vs launcher-only vs stable)
+- exact zip filename + SHA-256, whether it was this test build or stable `nacho-v1.0.10`
 - GPU/VRAM, driver version, CPU, RAM, Windows version, display/output resolution
 - fresh or warm cache, route/settings, what happened, expected vs actual
 - `logs\play.log` (zipped), `options.ini`/`user.env`/`nacho-theme.ini` if relevant, screenshots for

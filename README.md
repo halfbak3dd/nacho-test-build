@@ -10,10 +10,10 @@ the stable release**. The stable low-tier build stays at
 
 ## Release: [nacho-testing-20261218](https://github.com/halfbak3dnacho/nacho-test-build/releases/tag/nacho-testing-20261218)
 
-Both assets use the updated **Play Nacho Launcher v3** (`Play Nacho Launcher.exe`, 96,768 bytes,
+This build uses the updated **Play Nacho Launcher v3** (`Play Nacho Launcher.exe`, 96,768 bytes,
 SHA-256 `C2168C92426FE1EA2173DD86A8941D98A0CC57EB47531895ACF2F2141EF57176`).
 
-### 1. Combined test build - start here
+### Combined test build
 - Asset: [`nacho-public-test-20261218.zip`](https://github.com/halfbak3dnacho/nacho-test-build/releases/download/nacho-testing-20261218/nacho-public-test-20261218.zip)
   - size: 84,194,036 bytes
   - SHA-256: `052C828185D4EC3BF9DDC90710BCE1AAE392A03099140D15CC3934DBFFEDA32D`
@@ -28,14 +28,6 @@ SHA-256 `C2168C92426FE1EA2173DD86A8941D98A0CC57EB47531895ACF2F2141EF57176`).
 - Launcher: updated v3 with **GPU / TIER auto-detect** and **Options overlay** (frame rate,
   stream budget, controls/prompts including Auto follow device), plus themes and
   Saves / Open logs / Backup / Theme / Options / About.
-
-### 2. Launcher-only update (official engine unchanged)
-- Asset: [`nacho-launcher-v3-test.zip`](https://github.com/halfbak3dnacho/nacho-test-build/releases/download/nacho-testing-20261218/nacho-launcher-v3-test.zip)
-  - size: 84,186,700 bytes
-  - SHA-256: `E6051B3870247B51F5ABB3EBA9AEF584C61BAFD581DFB4D9588C12C25ED73BAF`
-- Sidecar: [`nacho-launcher-v3-test.sha256.txt`](nacho-launcher-v3-test.sha256.txt)
-- Same updated v3 launcher with the official LumeGX 1.0.8 engine binary and shaders unchanged.
-  Use this if you want to isolate launcher feedback from the engine candidate.
 
 ## Please test and report
 

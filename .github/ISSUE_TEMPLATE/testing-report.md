@@ -10,7 +10,7 @@ assignees: ""
 - [ ] Works for me
 - [ ] Works with issues
 - [ ] Does not start / crashes / unusable
-- Tested package: [ ] combined `nacho-public-test-20261218.zip` (SHA-256 `052C828185D4EC3BF9DDC90710BCE1AAE392A03099140D15CC3934DBFFEDA32D`) / [ ] launcher-only `nacho-launcher-v3-test.zip` (SHA-256 `E6051B3870247B51F5ABB3EBA9AEF584C61BAFD581DFB4D9588C12C25ED73BAF`)
+- Tested package: [ ] test build `nacho-public-test-20261218.zip` (SHA-256 `052C828185D4EC3BF9DDC90710BCE1AAE392A03099140D15CC3934DBFFEDA32D`) / [ ] stable `nacho-v1.0.10`
 - Actual zip SHA-256:
 - Also tested stable `nacho-v1.0.10`? Yes / No - same result? Yes / No / N/A:
 
